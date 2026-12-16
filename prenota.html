@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prenota — Fabiola's Nails & Beauty</title><meta name="description" content="Prenota il tuo momento su WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23B76E5D%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23FBF3EF%27%20text-anchor%3D%27middle%27%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-size:16px;line-height:1.6;overflow-x:hidden;padding-bottom:78px}
+a{text-decoration:none;color:inherit}img,svg{max-width:100%}
+.hdr{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:10px 16px}
+.brand{flex:1;min-width:0;line-height:1.15}.brand b{font-size:17px;font-weight:800;white-space:nowrap}
+.brand small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.75}
+.burger{width:48px;height:48px;flex:0 0 48px;border:0;cursor:pointer;font-size:22px;display:grid;place-items:center;background:none;color:inherit}
+.nav-d{display:none;gap:24px;font-size:15px;font-weight:600}
+@media(min-width:820px){.burger{display:none}.nav-d{display:flex}section{padding:84px 24px}.sticky{display:none}body{padding-bottom:0}}
+.mpanel{position:fixed;inset:0;z-index:90;display:none}.mpanel.open{display:block}
+.mpanel nav a{display:flex;align-items:center;min-height:54px;font-size:15.5px}
+section{padding:56px 20px}.wrap{max-width:1080px;margin:auto}
+input,select,textarea{width:100%;padding:14px;font-size:16px;margin:6px 0 14px;font-family:inherit;border:1px solid #0002;border-radius:10px;background:#fff;color:#222}
+label{font-size:14px;font-weight:600}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
+.sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
+footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
+
+.phero{padding:52px 20px 30px}.phero .wrap{max-width:1080px;margin:auto}
+.crumb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;font-weight:700;margin-bottom:10px}
+.nav-d a{opacity:.75;padding:6px 2px}.nav-d a.on{opacity:1}
+details{padding:16px 0;border-top:1px solid #8884}details summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none}
+details summary::-webkit-details-marker{display:none}details p{opacity:.82;margin-top:8px;max-width:640px}
+.hours{width:100%;max-width:460px;border-collapse:collapse}.hours td{padding:11px 0;border-top:1px solid #8884}
+.hours td:last-child{text-align:right;font-weight:700}
+.steps{display:grid;gap:14px;margin-top:8px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.cta-band{text-align:center}
+.mpanel nav a.on{font-weight:800}
+@media(min-width:820px){.sticky{display:none!important}body{padding-bottom:0!important}}
+@keyframes mfade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes mright{from{transform:translateX(105%)}to{transform:none}}
+@keyframes mleft{from{transform:translateX(-105%)}to{transform:none}}
+@keyframes mdown{from{transform:translateY(-105%)}to{transform:none}}
+@keyframes mup{from{transform:translateY(105%)}to{transform:none}}
+
+body{font-family:Jost,system-ui,sans-serif;background:#FBF3EF;color:#4A2C2A}
+.hdr{background:rgba(251,243,239,.92);backdrop-filter:blur(8px)}
+.burger{order:-1;color:#B76E5D}
+.brand{text-align:center}.brand b{font-family:'Cormorant Garamond',serif;font-size:19px;letter-spacing:.04em}
+.logo{width:42px;height:42px;flex:0 0 42px;border:1px solid #C6A15B;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:20px;color:#B76E5D}
+.hero{padding:44px 20px 56px;text-align:center}
+.arch{max-width:640px;margin:auto;border:1px solid #D9A08F;border-radius:999px 999px 24px 24px;padding:64px 28px 48px;background:linear-gradient(180deg,#F7E4DA,#FBF3EF)}
+.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#B76E5D;font-weight:600}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,10.5vw,72px);line-height:1.05;margin:16px 0}
+h1 em{color:#B76E5D}h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(30px,7vw,44px);text-align:center;margin-bottom:8px}
+.orn{text-align:center;color:#C6A15B;letter-spacing:.6em;margin-bottom:22px}
+.sub{max-width:520px;margin:auto;opacity:.85;text-align:center}
+.btn{display:inline-block;margin-top:24px;background:#B76E5D;color:#fff;padding:15px 34px;border-radius:999px;font-weight:600;letter-spacing:.06em;border:0;font-size:16px;cursor:pointer}
+.list{max-width:720px;margin:auto}
+.li{display:flex;align-items:baseline;gap:10px;padding:15px 0}
+.li h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;white-space:nowrap}
+.li .dots{flex:1;border-bottom:1px dotted #B76E5D88;transform:translateY(-4px)}
+.li .pr{font-family:'Cormorant Garamond',serif;font-size:21px;color:#B76E5D;white-space:nowrap}
+.li p{font-size:14px;opacity:.75}
+.cols{display:grid;gap:6px 44px}@media(min-width:820px){.cols{grid-template-columns:1fr 1fr}}
+.quote{background:#F3E0D6;text-align:center}.quote p{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,6vw,34px);font-style:italic;max-width:680px;margin:auto}
+.mpanel{background:rgba(247,228,218,.97);text-align:center;padding:22px}
+.mpanel .x{font-size:26px;background:none;border:0;cursor:pointer;color:#B76E5D}
+.mpanel nav{padding-top:44px}.mpanel nav a{justify-content:center;font-family:'Cormorant Garamond',serif;font-size:15.5px}
+.mpanel nav a span{font-size:32px}.mpanel nav a::after{content:'◆';color:#C6A15B;font-size:9px;margin-left:16px}
+.sticky{left:50%;transform:translateX(-50%);right:auto;width:min(94vw,460px);bottom:12px;background:rgba(251,243,239,.30);backdrop-filter:blur(14px);border:1px solid #D9A08F;border-radius:999px;padding:6px}
+.sticky a:first-child{flex:1;background:#B76E5D;color:#fff;border-radius:999px}
+.sticky a.call{flex:0 0 46px;width:46px;border-radius:50%;border:1px solid #B76E5D;color:#B76E5D;font-size:19px}
+.tel{font-family:'Cormorant Garamond',serif;font-size:26px}.maplink{color:#B76E5D;font-weight:600}
+#contatti{text-align:center}.addr{font-size:18px}
+
+.nav-d{margin-left:auto}.nav-d a.on{color:#B76E5D;border-bottom:1px solid #C6A15B}
+.mpanel{background:rgba(74,44,42,.35)}
+.mpanel .curtain{position:absolute;top:0;left:0;right:0;background:linear-gradient(180deg,#F7E4DA,#FBF3EF);border-radius:0 0 50% 50%/0 0 64px 64px;padding:34px 24px 58px;text-align:center;box-shadow:0 18px 40px rgba(74,44,42,.18)}
+.mpanel.open .curtain{animation:mdown .42s cubic-bezier(.2,.9,.3,1)}
+.mpanel .mk{letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#B76E5D;font-weight:600}
+.mpanel nav{margin-top:14px}
+.mpanel nav a{display:block;text-align:center;font-family:'Cormorant Garamond',serif;font-size:22px;padding:9px 0;min-height:52px}
+.mpanel nav a::after{content:'◆';display:block;color:#C6A15B;font-size:8px;margin-top:7px}
+.mpanel nav a:last-child::after{display:none}
+.mpanel nav a.on{color:#B76E5D;font-style:italic}
+.mpanel .x{margin-top:10px;width:48px;height:48px;border-radius:50%;border:1px solid #C6A15B;background:none;color:#B76E5D;font-size:19px;cursor:pointer}
+.phero{text-align:center;padding-top:48px}.phero h1{font-size:clamp(38px,10vw,64px)}
+.phero .sub{text-align:center}
+.steps>div{border:1px solid #D9A08F;border-radius:18px;padding:20px;text-align:center;background:#fff8}
+.steps h3{font-family:'Cormorant Garamond',serif;font-size:21px;color:#B76E5D}
+#contatti .hours{margin:auto;text-align:left}
+</style></head><body>
+<header class="hdr"><button class="burger" id="burger" aria-label="Apri menu">☰</button><div class="brand"><b>Fabiola's Nails &amp; Beauty</b><small>Atelier unghie · Pigneto</small></div><div class="logo">F</div><nav class="nav-d"><a href="index.html" class="">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="on">Prenota</a><a href="contatti.html" class="">Contatti</a></nav></header><div class="mpanel" id="mp"><div class="curtain"><p class="mk">Fabiola's · Menu</p>
+<nav><a href="index.html" class="">Home</a><a href="servizi.html" class="">Servizi</a><a href="listino.html" class="">Listino</a><a href="prenota.html" class="on">Prenota</a><a href="contatti.html" class="">Contatti</a></nav><button class="x" data-close aria-label="Chiudi menu">✕</button></div></div><section class="phero"><div class="wrap"><p class="crumb">Home / Prenota</p>
+<h1>Prenota</h1><p class="sub">Il tuo momento di bellezza, in tre semplici passi.</p></div></section>
+<section style="padding-top:6px"><div class="wrap"><div class="steps">
+<div><h3>1 · Scegli</h3><p>Servizio, giorno e orario che preferisci.</p></div>
+<div><h3>2 · Invia</h3><p>La richiesta parte su WhatsApp, già compilata.</p></div>
+<div><h3>3 · Conferma</h3><p>Ricevi la conferma in chat, senza telefonate.</p></div></div>
+<form id="bf" style="margin-top:26px"><label>Servizio</label><select id="bs"><option>Copertura gel</option><option>Semipermanente mani</option><option>Pedicure completa</option><option>Laminazione ciglia</option><option>Ricostruzione gel</option><option>Ceretta viso</option></select>
+<label>Giorno preferito</label><input type="date" id="bd">
+<label>Orario preferito</label><input type="time" id="bt">
+<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
+<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section><footer><div class="wrap">Fabiola's Nails & Beauty · Via Alba 46, 00176 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="prenota.html">Prenota su WhatsApp</a><a class="call" href="tel:+393464754063" aria-label="Chiama">☎</a></div>
+<script>
+var p=document.getElementById('mp'),b=document.getElementById('burger');
+function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]'))tog(false)});
+var bf=document.getElementById('bf');
+if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
+var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;
+var d=document.getElementById('bd').value,t=document.getElementById('bt').value,n=document.getElementById('bn').value;
+if(d)m+=' il '+d;if(t)m+=' alle '+t;if(n)m+='. Sono '+n;
+window.open('https://wa.me/393464754063?text='+encodeURIComponent(m),'_blank');});
+</script></body></html>
